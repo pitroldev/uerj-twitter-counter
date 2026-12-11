@@ -19,7 +19,7 @@ PyOTP==2.10.0
 six==1.17.0
 socksio==1.0.0
 soupsieve==2.10
-twifork[impersonate]==2.4.0
+twifork[impersonate]==2.4.1
 typing_extensions==4.16.0
 tzdata==2026.5
 tzlocal==5.4.4

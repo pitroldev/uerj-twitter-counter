@@ -125,7 +125,7 @@ async def run(request):
         return await execute(request, client, os.environ.get("X_EXPECTED_USERNAME", "contadoruerj"),
                              os.environ["TWIFORK_JOURNAL_PATH"])
     finally:
-        # twifork 2.4.0 exposes no combined close method.
+        # twifork 2.4.1 exposes no combined close method.
         await client.http.aclose()
         if client._curl_session is not None:
             await client._curl_session.close()
