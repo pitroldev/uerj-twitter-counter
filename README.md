@@ -50,7 +50,7 @@ Use `example.env` como referência e mantenha os segredos somente em `.env`.
 
 ## Publicação com twifork
 
-O publicador padrão é o [twifork](https://github.com/PawiX25/twifork), fixado em **2.4.0**, com Python 3.10 ou superior. Ele usa a sessão da conta para acessar a API interna do site, sem usar créditos da API oficial. As dependências Python ficam isoladas em `.venv`; as versões estão em `requirements-twifork.txt`.
+O publicador padrão é o [twifork](https://github.com/PawiX25/twifork), fixado em **2.4.1**, com Python 3.10 ou superior. Ele usa a sessão da conta para acessar a API interna do site, sem usar créditos da API oficial. As dependências Python ficam isoladas em `.venv`; as versões estão em `requirements-twifork.txt`.
 
 No `.env`, configure `X_AUTH_TOKEN` e `X_CT0` com os cookies `auth_token` e `ct0` da sua própria sessão do X. `X_EXPECTED_USERNAME` define a conta permitida e vale `contadoruerj` por padrão. O processo confirma essa identidade antes de qualquer escrita. Não envie cookies no chat, nos logs ou no Git. Esses cookies permitem acesso à conta e precisam ser renovados quando a sessão expirar.
 
